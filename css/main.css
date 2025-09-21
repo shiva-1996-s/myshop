@@ -1,0 +1,18 @@
+@font-face {
+    font-family: iranian;
+    src: url(../fonts/Iranian.ttf);
+}
+
+
+*{
+    direction: rtl;
+    font-family: iranian;
+    box-sizing: border-box;
+}
+body{
+    font-size: 16px;
+    margin: 0px;
+}
+a{
+    text-decoration: none;
+}
